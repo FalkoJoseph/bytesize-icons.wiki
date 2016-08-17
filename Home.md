@@ -2,7 +2,7 @@ Welcome to the bytesize-icons fart wiki!
 
 We will be releasing farts on a regular basis. To just show you a glimpse of our craft check this out:
 
-
+```
                ____________________                     
               |                   |_____    __          
               | FUCK MY BROWN ASS |     |__|  |_________
@@ -24,6 +24,6 @@ necroflow
 (    .'                                                         
  )__(    Toilet
 
-
+```
 
 
